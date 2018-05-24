@@ -1,1 +1,1 @@
-![](http://img.zcool.cn/community/0142135541fe180000019ae9b8cf86.jpg@1280w_1l_2o_100sh.png) 
+![](https://raw.githubusercontent.com/wiki/xingerkang/web/4d83f892f57def79a92cfeb3bccc843.png) 
